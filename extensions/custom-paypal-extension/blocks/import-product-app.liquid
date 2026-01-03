@@ -1,0 +1,18 @@
+<head>
+  <script
+    defer
+    src='https://www.paypal.com/sdk/js?client-id=AZels6ELxpNtqWtgKW7U2lWWXjliM2ySOt_gVlsTDa7G9XCtjnR9rHz3uRHZCVHdHztXTQyMFrJN0kG6&components=buttons&vault=true&intent=authorize'
+  ></script>
+  <script src='{{ 'import-product-app.js' | asset_url }}' defer></script>
+</head>
+<body>
+  <button class='ip-btn' onclick="console.log('Import Product')">Import Product</button>
+</body>
+{% schema %}
+{
+  "name": "Import Product App TAE",
+  "target": "body",
+  "stylesheet": "import-product-app.css",
+  "settings": []
+}
+{% endschema %}
